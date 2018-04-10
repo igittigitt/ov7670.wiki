@@ -6,4 +6,4 @@
 
 ## Links zu anderen Projekten
 
-* [https://github.com/maslovk/STM32_OV7670]
+* https://github.com/maslovk/STM32_OV7670
