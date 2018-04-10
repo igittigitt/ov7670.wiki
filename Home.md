@@ -4,7 +4,7 @@
 
 * [Gedanken bei der Entstehung des Projekts](https://github.com/igittigitt/ov7670/wiki/thoughts)
 * Das I²C-Protokoll (Grundlage für SCCB)
-* Das SCCB-Protokoll
+* [Das SCCB-Protokoll](https://github.com/igittigitt/ov7670/wiki/sccb)
 
 ## Links zu grundlagen, die für das Projekt wichtig sind
 
