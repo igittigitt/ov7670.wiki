@@ -2,7 +2,7 @@
 
 ## Links zu wichtigen Informationen, Datenblättern zum Chip
 
-* Gedanken bei der Entstehung des Projekts
+* [Gedanken bei der Entstehung des Projekts](https://github.com/igittigitt/ov7670/wiki/thoughts)
 * Das I²C-Protokoll (Grundlage für SCCB)
 * Das SCCB-Protokoll
 
