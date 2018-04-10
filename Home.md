@@ -2,8 +2,17 @@
 
 ## Links zu wichtigen Informationen, Datenblättern zum Chip
 
+* Gedanken bei der Entstehung des Projekts
+* Das I²C-Protokoll (Grundlage für SCCB)
+* Das SCCB-Protokoll
+
 ## Links zu grundlagen, die für das Projekt wichtig sind
+
+* Taktgenerator für den OV-Chip
 
 ## Links zu anderen Projekten
 
 * https://github.com/maslovk/STM32_OV7670
+
+## Sonstige, noch unsortiere Informationen
+
