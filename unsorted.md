@@ -18,10 +18,10 @@ Um den High-Pegel zu erreichen, wird der Pin als Eingang geschaltet. Dadurch bes
 
 Zum erzeugen einer logischen 1 wird das 4. Bit in PORTC und ebenfalls im DDRC  gelöscht.
 
-`PORTC &= ~(1<<4);`
+`PORTC &= ~(1<<4);`<br>
 `DDRC &= ~(1<<4);`
 
 Zum erzeugen einer logischen 0 wird das 4. Bit in PORTC ebenfalls auf 0 belassen und über das DDRC der Pin auf Ausgang mit dem Pegel-Low geschaltet:
 
-`PORTC &= ~(1<<4);`
+`PORTC &= ~(1<<4);`<br>
 `DDRC |= (1<<4);`
