@@ -8,7 +8,7 @@ tbc.
 tbc.
 
 ### Umsetzung am AVR-Controller
-<p>Die Umsetzung am AVR Mikrocontroller stellt sich als relativ leicht dar. Zunächst muss man als Neueinsteiger, aber von der Vorstellung trennen, dass ich den anliegenden Spannungspegel nur beeinflussen kann, wenn der Pin des Controllers auf Ausgang geschaltet ist.</p>
+<p>Die Umsetzung am AVR Mikrocontroller stellt sich als relativ leicht dar. Zunächst muss man sich als Neueinsteiger, aber von der Vorstellung trennen, dass ich den anliegenden Spannungspegel nur beeinflussen kann, wenn der Pin des Controllers auf Ausgang geschaltet ist.</p>
 <p>Nach wie vor wollen wir zwei Pegelstufen am Ausgang erzielen: High und Low <br>
 Um den High-Pegel zu erreichen, wird der Pin als Eingang geschaltet. Dadurch besteht eine hohe Impedanz am PIN und der externe (oder ggf. interne) Pull-Up Widerstand zieht die Leitung auf High (vorausgesetzt keiner der anderen Kommunikationspartnern auf dem Bus zieht die Leitung in diesem Moment auf Low). Somit erreiche ich einen High-Pegel auf der Busleitung, ohne den Leitungs-Pin explizit auf High zu schalten.</p>
 <p>Zum erzielen eines Low-Signals schalte ich den Pin auf Ausgang und lege eine Low Signal an den Pin an. Dadurch fließt der Strom über den Pin des Controllers, der dadurch auf GND geschaltet wird, ab und es liegt ein Low-Pegel an der Leitung an.</p>
