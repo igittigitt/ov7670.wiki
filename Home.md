@@ -1,11 +1,14 @@
 # Welcome to the ov7670 wiki!
 
 ## Links zu wichtigen Informationen, Datenblättern zum Chip
+### Projektbetreffend
+[Gedanken bei der Entstehung des Projekts](https://github.com/igittigitt/ov7670/wiki/thoughts)
 
-* [Gedanken bei der Entstehung des Projekts](https://github.com/igittigitt/ov7670/wiki/thoughts)
-* Das I²C-Protokoll (Grundlage für SCCB)
+###  Das I²C-Protokoll (Grundlage für SCCB)
 [Das SCCB-Protokoll](https://github.com/igittigitt/ov7670/wiki/sccb)
+
 [Das SCCB-Protokoll und sein Don't Care bit] (https://e2e.ti.com/support/dsp/davinci_digital_media_processors/f/99/t/120548)
+
 [Das SCCB-Protokoll und sein Don't Care bit - die 2.] (https://e2e.ti.com/support/embedded/linux/f/354/p/171390/862562#862562)
 
 ## Links zu Grundlagen, die für das Projekt wichtig sind
