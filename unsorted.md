@@ -37,4 +37,14 @@ tbc.
 Der IC AL422B ist ist ein First-In-First-Out Buffer, der auf der OV7670 Variante mit FIFO verbaut ist.
 Dieser Abschnitt soll ein Grundverständnis über die Funktionsweise dieses Bausteins und dessen benötigten Ein- bzw. Ausgänge in Zusammenhang mit der Nutzung des OV7670 vermitteln.
 
+## Pin Beschreibung
+tbc.
+
+## Funktionen
+tbc.
+
+## Initialisierung
+
+## Lesezugriff
+Befinden sich /RE und /OE auf einem Low-Pegel und RCK weißt eine steigende Flanke auf, so wird der Datenoutput D0-D8 in die Datenregister geschrieben. Die Daten stehen nach 15ns zur Verfügung.
 tbc.
