@@ -26,14 +26,14 @@ Zum erzeugen einer logischen 0 wird das 4. Bit in PORTC ebenfalls auf 0 belassen
 `PORTC &= ~(1<<4);`<br>
 `DDRC |= (1<<4);`
 
-#OV7670 - mit FIFO
+# OV7670 - mit FIFO
 In diesem Kapitel wird das OV7670 Kameramodul mit verbautem FIFO beschrieben.
 Im Gegensatz zu Gegensatz zu der Variante ohne FIFO besitzt dieses Modul 22 nach außen geführte PINs.
 ![Pin-Layout](https://image.ibb.co/cva398/Post.png)
 
 tbc.
 
-#AL422B - 3M-Bit Frame Buffer
+# AL422B - 3M-Bit Frame Buffer
 Der IC AL422B ist ist ein First-In-First-Out Buffer, der auf der OV7670 Variante mit FIFO verbaut ist.
 Dieser Abschnitt soll ein Grundverständnis über die Funktionsweise dieses Bausteins und dessen benötigten Ein- bzw. Ausgänge in Zusammenhang mit der Nutzung des OV7670 vermitteln.
 
