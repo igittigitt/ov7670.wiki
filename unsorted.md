@@ -31,6 +31,26 @@ In diesem Kapitel wird das OV7670 Kameramodul mit verbautem FIFO beschrieben.
 Im Gegensatz zu Gegensatz zu der Variante ohne FIFO besitzt dieses Modul 22 nach außen geführte PINs.
 ![Pin-Layout](https://image.ibb.co/cva398/Post.png)
 
+## Pin Beschreibung
+<table>
+<tr><th>Input/Output</th><th>Pin Bezeichnung</th><th>Beschreibung</th></tr>
+<tr><td>Input</td><td>3.3V</td><td>Über diesen Pin wird die Kamera mit Strom versorgt</td></tr>
+<tr><td>Input</td><td>GND</td><td>Dieser Pin wird mit dem GND des Mikrocontrollers verbunden</td></tr>
+<tr><td>Input</td><td>SIOC</td><td>SCCB Clock - Interface zur I2C Clock des Atmegas kann genutzt werden</td></tr>
+<tr><td>Input/Output</td><td>SIOD</td><td>SCCB Data - Interface zur I2C Daten Leitung des Atmegas kann genutzt werden</td></tr>
+<tr><td>Output</td><td>VSYNC</td><td>Markiert den Anfang eines Bildes</td></tr>
+<tr><td>Output</td><td>HREF</td><td>Während ein Datenbyte am Videoausgang anliegt, ist dieser Pin HIGH</td></tr>
+<tr><td>Output</td><td>D7...D0</td><td>Video Output Byte</td></tr>
+<tr><td>Input</td><td>RST</td><td>Mit diesem Pin wird die Kamera reseted</td></tr>
+<tr><td>Input</td><td>PWDN</td><td>Mit diesem Pin kann die Kamera in den PowerDown Modus versetzt werden</td></tr>
+<tr><td>Output</td><td>STR</td><td>Mit diesem Pin kann eine externe Beleuchtung angesteuert werden</td></tr>
+<tr><td>Input</td><td>RCK</td><td>Clock mit der die Daten von dem Video Port eingelesen werden</td></tr>
+<tr><td>Input</td><td>WR</td><td>Mit diesem Pin wird der Schreibzugriff auf den Frame Buffer Speicher gewährt</td></tr>
+<tr><td>Input</td><td>OE</td><td>Steuerung des Camera Outputs, Feststellen ob die anliegenden Daten gültig sind</td></tr>
+<tr><td>Input</td><td>WRST</td><td>Der Schreibzeiger des Buffers wird auf den Anfgang des Buffers gesetzt</td></tr>
+<tr><td>Input</td><td>RRST</td><td>Lesezeiger des Buffers wird auf den Anfang des Buffers gesetzt</td></tr>
+</table>
+
 tbc.
 
 # AL422B - 3M-Bit Frame Buffer
