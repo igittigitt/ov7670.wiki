@@ -33,4 +33,6 @@ _noch ausstehend_
 
 ## Sonstige, noch unsortierte Informationen
 
+# Links zu evtl. hilfreichen Websiten:
+* http://embeddedprogrammer.blogspot.com/2012/07/hacking-ov7670-camera-module-sccb-cheat.html
 
