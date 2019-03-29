@@ -4,10 +4,10 @@ Der Grundgedanke bei der Erstellung des Terminalprogrammes ist, ein Tool zur Ver
 Das Terminal soll über die Lese-/Schreiboperationen von Registern hinaus auch die Möglichkeit besitzen, das aufgenommene Bild darzustellen.
 
 ## Entstehung
-
 Bei der Entstehung des Terminal Programms waren maßgeblich die folgenden User des Mikrocontroller.net Forums beteiligt:
 - 
 - 
 - 
-- 
+-
+ 
 #Funktionsweise
