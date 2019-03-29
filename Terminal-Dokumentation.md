@@ -5,9 +5,5 @@ Das Terminal soll über die Lese-/Schreiboperationen von Registern hinaus auch d
 
 ## Entstehung
 Bei der Entstehung des Terminal Programms waren maßgeblich die folgenden User des Mikrocontroller.net Forums beteiligt:
-- 
-- 
-- 
--
  
 #Funktionsweise
